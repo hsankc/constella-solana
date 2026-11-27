@@ -1,0 +1,4 @@
+title: Constella (Solana)
+description: Kanıtlanabilir kişisel veri kooperatifi — Dev3pack hackathon çalışma alanı
+theme: jekyll-theme-cayman
+exclude: [collab/logs, node_modules, target]

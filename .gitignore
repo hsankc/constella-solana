@@ -1,0 +1,11 @@
+node_modules/
+target/
+.anchor/
+dist/
+.env
+*.keypair.json
+id.json
+collab/logs/
+keys/
+collab/ideation/
+.claude/launch.json
